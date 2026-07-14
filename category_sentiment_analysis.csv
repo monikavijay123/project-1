@@ -1,0 +1,19 @@
+feedback_category,sentiment_label,count,avg_score
+Customer Service,Negative,99,19.54
+Customer Service,Neutral,129,51.34
+Customer Service,Positive,285,82.74
+Delivery Speed,Negative,82,21.14
+Delivery Speed,Neutral,113,52.0
+Delivery Speed,Positive,330,81.6
+Packaging,Negative,101,19.53
+Packaging,Neutral,115,50.77
+Packaging,Positive,315,82.12
+Pricing,Negative,97,19.89
+Pricing,Neutral,106,52.16
+Pricing,Positive,279,81.45
+Product Quality,Negative,89,20.08
+Product Quality,Neutral,114,51.65
+Product Quality,Positive,279,81.37
+User Experience,Negative,103,21.32
+User Experience,Neutral,90,52.0
+User Experience,Positive,274,80.75
